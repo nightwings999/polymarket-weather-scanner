@@ -1,0 +1,9 @@
+# Scan outputs and local data — do not commit
+*.json
+*.txt
+!requirements.txt
+wx/
+scans/
+__pycache__/
+*.pyc
+.DS_Store
